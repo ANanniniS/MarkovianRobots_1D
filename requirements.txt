@@ -1,1 +1,2 @@
-"numpy" | Out-File -Encoding ascii requirements.txt
+numpy
+matplotlib
